@@ -44,7 +44,7 @@ Estou constantemente aprimorando meus conhecimentos em Python, SQL, Power BI e A
 
 ### 🤝 Vamos nos conectar?
 
-- LinkedIn: [Meu perfil profissional]([(https://www.linkedin.com/in/felipe-barbosa-christanelli-80860599/))]
+- LinkedIn: [Meu perfil profissional]((https://www.linkedin.com/in/felipe-barbosa-christanelli-80860599/))
 
 ---
 
@@ -53,5 +53,9 @@ Estou constantemente aprimorando meus conhecimentos em Python, SQL, Power BI e A
 
 <!--
 **FelipeChristanelli/FelipeChristanelli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+
+
+- LinkedIn: [Meu perfil profissional](INSIRA_SEU_LINK_DO_LINKEDIN)
 
 
